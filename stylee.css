@@ -1,0 +1,341 @@
+header{
+    background:rgb(147, 188, 224);
+    padding: 20px ;
+}
+.header-top{
+    background: black;
+    padding: 15px 20px;
+    display: flex;
+}
+.header-top i{
+    color: orange;
+}
+.header-top span{
+    color: #fff;
+    font: 16px Arial;
+}
+.header-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font: 25px Arial;
+}
+h3{
+    color: #0355cc;
+}
+.header-menu i{
+    font: 30px ;
+}
+.header-dmenu{
+    display: none;
+}
+h2{
+    color: #0355cc;
+    font:bold 40px Arial;
+    padding: 30px 0 20px 0;
+}
+.slider-txt p{
+    color: #333;
+    padding-bottom:30px ;
+}
+.slider-txt a{
+    font: 18px Arial;
+    background: orange;
+    text-align: center;
+    padding: 10px 40px;
+    color: #fff;
+    border-radius: 5px;
+}
+.slider-img img{
+    width: 400px;
+    padding-top: 30px;
+}
+.card-img i{
+    font-size: 50px ;
+}
+.card-img p{
+    font: bold 20px Arial;
+    padding-top: 20px;
+}
+.card-img{
+    text-align: center;
+    border: 1px solid #fff;
+    padding: 50px 130px;
+    margin: 0 auto;
+    margin-top: 30px;
+    box-shadow: 20px;
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.2);
+}
+.card-img:hover {
+    color: #fff;
+    background: orange;
+    transition: .3s ;
+}
+h1{
+    font: bold 40px Arial;
+    padding: 100px 0 10px 0;
+}
+.about-txt p{
+    font: 20px Arial;
+    padding-bottom:30px ;
+}
+.about-txt a{
+    font: 15px Arial;
+    border: 1px solid #0355cc;
+    color: #fff;
+    background: #0355cc;
+    padding: 10px 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+.about-img img{
+    padding-top:30px ;
+}
+.about-txt a:hover{
+    color: #0355cc;
+    background: #fff;
+    transition: .3s;
+}
+.provide{
+    background: rgb(147, 188, 224);
+    margin-top: 30px ;
+}
+.provide-txt h2{
+    color: #0355cc;
+    font:bold 40px Arial;
+    padding: 30px 0 20px 0;
+}
+.provide-txt p{
+    color: #333;
+    padding-bottom:20px ;
+}
+.provide-txt a{
+    font: 18px Arial;
+    background: orange;
+    text-align: center;
+    padding: 10px 40px;
+    color: #fff;
+    border-radius: 5px;
+}
+.provide-img{
+    padding-top: 60px;
+}
+.service-txt h1{
+    font: bold 40px Arial;
+    text-align: center;
+}
+.service-img img{
+    width: 70px;
+}
+h4{
+    font: bold 20px Arial;
+    padding-top: 20px;
+}
+h6{
+    font: bold 20px Arial;
+    padding-top: 10px;
+}
+.service-img{
+    text-align: center;
+    border: 1px solid #fff;
+    padding: 40px 50px;
+    margin: 0 auto;
+    margin-top: 30px;
+    box-shadow: 20px;
+    box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.2);
+}
+.service :hover {
+    color: #fff;
+    background: orange;
+    transition: .3s ;
+}
+.service-btn{
+    margin-top: 20px;
+    text-align: center;
+}
+.service-btn a{
+    font: 15px Arial;
+    border: 1px solid #0355cc;
+    color: #fff;
+    background: #0355cc;
+    padding: 10px 30px;
+    text-align: center;
+    border-radius: 2px;
+}
+.service-btn a:hover{
+    color: #0355cc;
+    background: #fff;
+    transition: .3s;
+}
+.contact-input input{
+    display: block;
+    width: 500px;
+    padding: 20px 0;
+    margin: 20px 0;
+}
+.contact-btn{
+    margin: 40px 0;
+}
+.contact-btn a{
+    font: 15px Arial;
+    border: 1px solid #0355cc;
+    color: #fff;
+    background: #0355cc;
+    padding: 30px 50px;
+    text-align: center;
+    border-radius: 2px;
+}
+.contact-btn a:hover{
+    color: #0355cc;
+    background: #fff;
+    transition: .3s;
+}
+.contactus2{
+    background:  rgb(3, 3, 49);
+    margin-top: 30px;
+}
+.cusi{
+    padding-bottom:10px;
+}
+.cusi i{
+    font-size: 30px;
+    color: #fff;
+    background: #0355cc;
+    border-radius: 100%;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contactus2-txt{
+    color: #fff;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.cus p{
+    color: #fff;
+}
+.cusi :hover{
+    background-color: orange;
+    transition:.3s
+}
+.followus-txt h2{
+    font-size: 30px;
+    color: #fff;
+    text-align: center;
+}
+.logo{
+    color: #fff;
+    text-align: center;
+    font-size: 30px;
+}
+.logo a:hover:nth-child(1) {
+    margin: 0;
+    border-radius: 20%;
+    transition: .3s ease;
+    color:#E1306C;
+}
+.logo a:hover:nth-child(2) {
+    margin: 0;
+    border-radius: 10%;
+    transition: .3s ease;
+    color: orange;
+}
+.logo a:hover:nth-child(3) {
+    margin: 0;
+    border-radius: 50%;
+    transition: .3s ease;
+    color: rgb(127, 127, 215);
+}
+footer{
+    background: rgb(3, 3, 49);
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+.footertext{
+    margin-top: 30px;
+}
+@media only screen and (min-width: 768px) {
+    .header-top{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .header-menu{
+        display: none;
+    }
+    .header-dmenu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    }
+    h3{
+        font: 25px Arial;
+        color: #0355cc;
+    }
+    .header-dmenu ul{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .header-dmenu ul li a{
+        font:16px Arial ;
+        padding: 0 30px;
+    }
+    .header-dmenu ul li  a:hover{
+        color: rgb(75, 102, 126);
+    }
+    .slider{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0 190px;
+    }
+    .card{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px 90px;
+    }
+    .about{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 60px;
+    }
+    .about-img img{
+        max-width: 500px;
+        margin-left: 30px;
+        margin-top: 30px;
+    }
+    .provide{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 50px;
+    }
+    .service{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 0 20px;
+    } 
+    .contactus{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 0 20px;
+    }
+    .cuss{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 50px;
+    }
+}
